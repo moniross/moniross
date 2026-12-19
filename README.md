@@ -12,10 +12,10 @@ Software Developer and 42 School student passionate about low-level programming,
 
 **Languages:** C, C++, JavaScript, TypeScript, HTML, CSS, SQL
 
-**Frontend:** React, Next.js, Tailwind CSS
+**Frontend:** React, Tailwind CSS
 
 **Backend:** Node.js, Express, Prisma
 
-**Databases:** PostgreSQL, Redis
+**Databases:** PostgreSQL
 
 **Tools:** Docker, Linux, Git & GitHub, REST APIs
